@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e8"><meta name="description" content="Kopi Senja — secangkir cerita dari biji pilihan. Temukan menu kopi lokal, harga, dan pesan langsung lewat WhatsApp.">
+  <title>Kopi Senja — Secangkir Cerita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#home" aria-label="Kopi Senja beranda"><span class="brand-mark">K<span>·</span>S</span><span>KOPI SENJA<small>ROASTED WITH CARE</small></span></a>
+<nav class="desktop-nav"><a href="#cerita">Cerita kami</a><a href="#menu">Menu</a><a href="#kunjungi">Kunjungi</a></nav><a class="nav-order" href="#menu">Lihat menu <span>↗</span></a></header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><div class="eyebrow"><span></span> KOPI LOKAL · DIRACIK DENGAN CERITA</div><h1>Hari yang baik<br>dimulai dari<br><em>secangkir kopi.</em></h1><p>Biji pilihan, racikan sepenuh hati, dan suasana yang selalu terasa seperti pulang.</p><div class="hero-actions"><a class="button button-dark" href="#menu">Jelajahi menu <span>↓</span></a><a class="text-link" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20ingin%20pesan" target="_blank" rel="noreferrer">Pesan sekarang <span>↗</span></a></div><div class="social-proof"><div class="avatar-stack"><i>☕</i><i>✦</i><i>♡</i></div><span><b>Teman ngopi sejak 2019</b><small>Diracik dekat, dinikmati bersama.</small></span></div></div>
+<div class="hero-visual"><div class="hero-photo"></div><div class="photo-stamp"><span>EST.</span><b>2019</b><span>JAKARTA</span></div><div class="photo-caption"><span>01 / 03</span><span>House blend · Gula aren</span></div><div class="coffee-note"><span class="note-star">✳</span><small>GOOD DAYS<br>START SLOW.</small></div></div></section>
+<section class="ticker"><span>DIRACIK SEPENUH HATI</span><i>✳</i><span>BIJI PILIHAN NUSANTARA</span><i>✳</i><span>SECANGKIR CERITA</span><i>✳</i><span>DIRACIK SEPENUH HATI</span></section>
+<section class="menu-section" id="menu"><div class="section-heading"><div><div class="eyebrow"><span></span> DARI BAR KAMI</div><h2>Menu <em>favorit.</em></h2><p>Temukan teman terbaik untuk jeda hari ini.</p></div><a class="text-link menu-link" href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">Pesan via WhatsApp ↗</a></div>
+<div class="filters" id="filters" aria-label="Filter kategori"></div><div class="menu-grid" id="menu-grid"><div class="loading">Menu sedang diracik<span>✳</span></div></div></section>
+<section class="story" id="cerita"><div class="story-image"><div class="story-image-inner"></div><div class="story-label">DARI KEBUN<br>KE CANGKIR</div></div><div class="story-copy"><div class="eyebrow"><span></span> SEDIKIT TENTANG KAMI</div><h2>Kopi yang baik<br>punya <em>cerita.</em></h2><p>Kami percaya kopi enak tak harus rumit. Kami bekerja bersama petani lokal, memilih biji yang ditanam dengan penuh perhatian, lalu meraciknya segar setiap hari di lingkungan kita.</p><p>Datang untuk kopinya. Tinggal karena suasananya.</p><a class="text-link" href="#kunjungi">Kenali rumah kami <span>↓</span></a><div class="story-sign">Dengan hangat, <span>tim Kopi Senja</span></div></div></section>
+<section class="visit" id="kunjungi"><div class="visit-copy"><div class="eyebrow eyebrow-light"><span></span> KAMI MENUNGGUMU</div><h2>Tempat singgah<br>favoritmu <em>berikutnya.</em></h2><p>Jl. Melati No. 12, Jakarta Selatan<br>Setiap hari · 08.00 — 22.00 WIB</p><div class="visit-actions"><a class="button button-cream" href="https://maps.google.com/?q=Kopi+Senja+Jakarta" target="_blank" rel="noreferrer">Temukan kami <span>↗</span></a><a class="visit-phone" href="tel:+6281234567890">+62 812 3456 7890</a></div></div><div class="visit-card"><span class="card-sun">✳</span><small>ADA CERITA<br>DI SETIAP</small><b>cangkir.</b><span class="card-bottom">SEE YOU AT SENJA ☕</span></div></section>
+</main><footer><a class="brand footer-brand" href="#home"><span class="brand-mark">K<span>·</span>S</span><span>KOPI SENJA<small>ROASTED WITH CARE</small></span></a><span>© 2026 Kopi Senja. Dibuat dengan sepenuh hati.</span><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></footer>
+</body></html>
