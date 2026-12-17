@@ -1,0 +1,7 @@
+{
+  "name": "kopi-senja",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page Kopi Senja — kopi lokal, diracik dengan cerita.",
+  "scripts": { "dev": "php -S localhost:8000 -t public public/router.php" }
+}
