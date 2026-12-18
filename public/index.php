@@ -1,23 +1,52 @@
 <!doctype html>
 <html lang="id">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f0e8"><meta name="description" content="Kopi Senja — secangkir cerita dari biji pilihan. Temukan menu kopi lokal, harga, dan pesan langsung lewat WhatsApp.">
-  <title>Kopi Senja — Secangkir Cerita</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff9e9">
+  <meta name="description" content="Meow Juice Fresh — jus buah segar yang diracik ceria. Lihat menu, harga, dan pesan lewat WhatsApp.">
+  <title>Meow Juice Fresh — Segarnya Bikin Meow!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
 </head>
 <body>
-<header class="topbar"><a class="brand" href="#home" aria-label="Kopi Senja beranda"><span class="brand-mark">K<span>·</span>S</span><span>KOPI SENJA<small>ROASTED WITH CARE</small></span></a>
-<nav class="desktop-nav"><a href="#cerita">Cerita kami</a><a href="#menu">Menu</a><a href="#kunjungi">Kunjungi</a></nav><a class="nav-order" href="#menu">Lihat menu <span>↗</span></a></header>
+<header class="topbar">
+  <a class="brand" href="#home" aria-label="Meow Juice Fresh beranda">
+    <span class="brand-mark"><img src="/assets/meow-juice-logo.jpg" alt=""></span>
+    <span class="brand-name">Meow Juice <b>Fresh</b><small>FRESH FRUIT · HAPPY MOOD</small></span>
+  </a>
+  <nav class="desktop-nav" aria-label="Navigasi utama"><a href="#cerita">Tentang kami</a><a href="#menu">Menu jus</a><a href="#kunjungi">Kontak</a></nav>
+  <a class="nav-order" href="#menu">Pesan jus <span>↗</span></a>
+</header>
 <main>
-<section class="hero" id="home"><div class="hero-copy"><div class="eyebrow"><span></span> KOPI LOKAL · DIRACIK DENGAN CERITA</div><h1>Hari yang baik<br>dimulai dari<br><em>secangkir kopi.</em></h1><p>Biji pilihan, racikan sepenuh hati, dan suasana yang selalu terasa seperti pulang.</p><div class="hero-actions"><a class="button button-dark" href="#menu">Jelajahi menu <span>↓</span></a><a class="text-link" href="https://wa.me/6281234567890?text=Halo%20Kopi%20Senja%2C%20saya%20ingin%20pesan" target="_blank" rel="noreferrer">Pesan sekarang <span>↗</span></a></div><div class="social-proof"><div class="avatar-stack"><i>☕</i><i>✦</i><i>♡</i></div><span><b>Teman ngopi sejak 2019</b><small>Diracik dekat, dinikmati bersama.</small></span></div></div>
-<div class="hero-visual"><div class="hero-photo"></div><div class="photo-stamp"><span>EST.</span><b>2019</b><span>JAKARTA</span></div><div class="photo-caption"><span>01 / 03</span><span>House blend · Gula aren</span></div><div class="coffee-note"><span class="note-star">✳</span><small>GOOD DAYS<br>START SLOW.</small></div></div></section>
-<section class="ticker"><span>DIRACIK SEPENUH HATI</span><i>✳</i><span>BIJI PILIHAN NUSANTARA</span><i>✳</i><span>SECANGKIR CERITA</span><i>✳</i><span>DIRACIK SEPENUH HATI</span></section>
-<section class="menu-section" id="menu"><div class="section-heading"><div><div class="eyebrow"><span></span> DARI BAR KAMI</div><h2>Menu <em>favorit.</em></h2><p>Temukan teman terbaik untuk jeda hari ini.</p></div><a class="text-link menu-link" href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">Pesan via WhatsApp ↗</a></div>
-<div class="filters" id="filters" aria-label="Filter kategori"></div><div class="menu-grid" id="menu-grid"><div class="loading">Menu sedang diracik<span>✳</span></div></div></section>
-<section class="story" id="cerita"><div class="story-image"><div class="story-image-inner"></div><div class="story-label">DARI KEBUN<br>KE CANGKIR</div></div><div class="story-copy"><div class="eyebrow"><span></span> SEDIKIT TENTANG KAMI</div><h2>Kopi yang baik<br>punya <em>cerita.</em></h2><p>Kami percaya kopi enak tak harus rumit. Kami bekerja bersama petani lokal, memilih biji yang ditanam dengan penuh perhatian, lalu meraciknya segar setiap hari di lingkungan kita.</p><p>Datang untuk kopinya. Tinggal karena suasananya.</p><a class="text-link" href="#kunjungi">Kenali rumah kami <span>↓</span></a><div class="story-sign">Dengan hangat, <span>tim Kopi Senja</span></div></div></section>
-<section class="visit" id="kunjungi"><div class="visit-copy"><div class="eyebrow eyebrow-light"><span></span> KAMI MENUNGGUMU</div><h2>Tempat singgah<br>favoritmu <em>berikutnya.</em></h2><p>Jl. Melati No. 12, Jakarta Selatan<br>Setiap hari · 08.00 — 22.00 WIB</p><div class="visit-actions"><a class="button button-cream" href="https://maps.google.com/?q=Kopi+Senja+Jakarta" target="_blank" rel="noreferrer">Temukan kami <span>↗</span></a><a class="visit-phone" href="tel:+6281234567890">+62 812 3456 7890</a></div></div><div class="visit-card"><span class="card-sun">✳</span><small>ADA CERITA<br>DI SETIAP</small><b>cangkir.</b><span class="card-bottom">SEE YOU AT SENJA ☕</span></div></section>
-</main><footer><a class="brand footer-brand" href="#home"><span class="brand-mark">K<span>·</span>S</span><span>KOPI SENJA<small>ROASTED WITH CARE</small></span></a><span>© 2026 Kopi Senja. Dibuat dengan sepenuh hati.</span><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></footer>
-</body></html>
+  <section class="hero" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="eyebrow-spark">✳</span> BUAH SEGAR · DIBUAT CERIA</div>
+      <h1>Segarnya buah,<br>serunya <em>Meow!</em></h1>
+      <p>Jus buah penuh warna, diracik segar untuk nemenin hari baikmu. Pilih rasa favorit, kami siapkan dengan senyum.</p>
+      <div class="hero-actions"><a class="button button-green" href="#menu">Lihat menu <span>↓</span></a><a class="text-link" href="https://wa.me/6281234567890?text=Halo%20Meow%20Juice%20Fresh%2C%20saya%20ingin%20pesan" target="_blank" rel="noreferrer">Pesan via WhatsApp <span>↗</span></a></div>
+      <div class="fresh-note"><span class="fresh-icon">🍊</span><span><b>Segar setiap tegukan</b><small>Pilihan buah penuh warna</small></span><span class="fresh-heart">♡</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-sun"></div><div class="hero-doodle doodle-one">✳</div><div class="hero-doodle doodle-two">✦</div>
+      <div class="hero-photo"><img src="/assets/meow-juice-cup.jpg" alt="Cup Meow Juice Fresh dengan ilustrasi kucing dan jus jeruk mangga"></div>
+      <div class="photo-sticker"><span>100%</span><small>HAPPY<br>SIPS!</small></div>
+      <div class="hero-caption"><span>FRESHLY MADE</span><span>♡ MEOW JUICE FRESH</span></div>
+    </div>
+  </section>
+  <section class="ticker" aria-label="Keunggulan Meow Juice Fresh"><span>BUAH PILIHAN</span><i>✳</i><span>WARNA-WARNI</span><i>✳</i><span>SEGAR DAN CERIA</span><i>✳</i><span>BUAH PILIHAN</span><i>✳</i></section>
+  <section class="menu-section" id="menu">
+    <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-spark">✳</span> PILIH RASA FAVORITMU</div><h2>Menu jus <em>ceria.</em></h2><p>Dari rasa klasik sampai racikan buah yang bikin penasaran.</p></div><a class="text-link menu-link" href="https://wa.me/6281234567890" target="_blank" rel="noreferrer">Tanya menu hari ini ↗</a></div>
+    <div class="filters" id="filters" aria-label="Filter kategori"></div>
+    <div class="menu-grid" id="menu-grid"><div class="loading">Menu sedang disiapkan<span>🍊</span></div></div>
+  </section>
+  <section class="promise" aria-label="Tentang menu kami"><div class="promise-item"><span>🍎</span><div><b>Buah penuh warna</b><small>Pilih rasa yang kamu suka</small></div></div><div class="promise-divider"></div><div class="promise-item"><span>🥭</span><div><b>Racikan menyenangkan</b><small>Segar untuk temani harimu</small></div></div><div class="promise-divider"></div><div class="promise-item"><span>🐱</span><div><b>Semangat Meow!</b><small>Satu teguk, mood ikut ceria</small></div></div></section>
+  <section class="story" id="cerita"><div class="story-art"><div class="story-orbit orbit-one"></div><div class="story-orbit orbit-two"></div><img src="/assets/meow-juice-logo.jpg" alt="Logo Meow Juice Fresh dengan kucing, jeruk, dan mangga"><span class="story-spark spark-one">✳</span><span class="story-spark spark-two">✦</span></div><div class="story-copy"><div class="eyebrow"><span class="eyebrow-spark">✳</span> KENALAN DULU, YUK!</div><h2>Buah segar<br>dengan mood <em>meow.</em></h2><p>Meow Juice Fresh hadir untuk bikin pilihan jus buah terasa lebih seru. Warna ceria, rasa buah favorit, dan maskot kucing yang siap nemenin waktu santaimu.</p><p>Temukan racikan kesukaanmu, lalu bagikan momen segarnya!</p><a class="text-link" href="#kunjungi">Yuk, mampir <span>↓</span></a><div class="story-sign">Salam segar, <span>Meow Juice Fresh ฅ^•ﻌ•^ฅ</span></div></div></section>
+  <section class="visit" id="kunjungi"><div class="visit-copy"><div class="eyebrow eyebrow-light"><span class="eyebrow-spark">✳</span> KAMI MENUNGGUMU</div><h2>Siap buat tegukan<br>yang <em>ceria?</em></h2><p>Jl. Melati No. 12, Jakarta Selatan<br>Setiap hari · 08.00 — 22.00 WIB</p><div class="visit-actions"><a class="button button-yellow" href="https://maps.google.com/?q=Meow+Juice+Fresh+Jakarta" target="_blank" rel="noreferrer">Temukan kami <span>↗</span></a><a class="visit-phone" href="tel:+6281234567890">+62 812 3456 7890</a></div></div><div class="visit-card"><img src="/assets/meow-juice-logo.jpg" alt="Meow Juice Fresh"><span class="card-bottom">SIP HAPPY · FEEL FRESH</span></div></section>
+</main>
+<footer><a class="brand footer-brand" href="#home"><span class="brand-mark"><img src="/assets/meow-juice-logo.jpg" alt=""></span><span class="brand-name">Meow Juice <b>Fresh</b><small>FRESH FRUIT · HAPPY MOOD</small></span></a><span>© 2026 Meow Juice Fresh. Dibuat dengan ceria.</span><a href="https://instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a></footer>
+</body>
+</html>
