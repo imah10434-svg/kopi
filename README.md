@@ -1,14 +1,14 @@
-# Kopi Senja
+# Meow Juice Fresh
 
-Landing page toko kopi dengan PHP, JavaScript, CSS, container Docker di Vercel, dan Neon PostgreSQL.
+Landing page toko jus buah dengan PHP, JavaScript, CSS responsif, container Docker di Vercel, dan Neon PostgreSQL. Identitas visual menggunakan logo serta mockup cup Meow Juice Fresh.
 
 ## Menjalankan lokal
 
-Jalankan `php -S localhost:8000 -t public public/router.php`, lalu buka http://localhost:8000. Tanpa `DATABASE_URL`, endpoint menu memakai data contoh.
+Jalankan `php -S localhost:8000 -t public public/router.php`, lalu buka http://localhost:8000. Tanpa `DATABASE_URL`, endpoint menu memakai data contoh jus.
 
 ## Neon
 
-Skema dan enam menu awal sudah dibuat pada project Neon `kopi-senja` di region AWS Singapore. Untuk environment lokal, gunakan connection string Neon sebagai `DATABASE_URL`. Di Vercel, simpan nilai itu pada Environment Variables sebagai **sensitive**. Jangan commit kredensial atau `.env`.
+Skema ada di `database/schema.sql`. Untuk environment lokal, gunakan connection string Neon sebagai `DATABASE_URL`. Di Vercel, simpan nilai itu pada Environment Variables sebagai sensitive. Jangan commit kredensial atau `.env`.
 
 ## Vercel
 
@@ -22,6 +22,7 @@ Ganti nomor WhatsApp, alamat, jam buka, dan tautan media sosial contoh di `publi
 
 - `public/index.php`: landing page
 - `public/style.css`, `public/app.js`: desain responsif dan filter menu
+- `public/assets`: logo dan mockup kemasan Meow Juice Fresh
 - `public/router.php`, `Dockerfile`: routing PHP dan runtime container
-- `api/menu.php`: API menu dari Neon dengan fallback demo
+- `api/menu.php`: API menu dari Neon dengan fallback demo jus
 - `database/schema.sql`: skema tabel dan data menu awal
